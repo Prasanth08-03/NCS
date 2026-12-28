@@ -1,0 +1,65 @@
+export const VIDEO_CATEGORIES = [
+    'Action',
+    'Drama',
+    'Comedy',
+    'Sci-Fi',
+    'Thiller',
+    'Documentry',
+    'Horror',
+    'Romance',
+    'Adventure',
+    'Fantasy',
+    'Animation',
+    'Crime',
+    'Mystery',
+    'Biograpy',
+    'History',
+    'War',
+    'Western',
+    'Musical',
+    'Sport',
+    'Family'
+];
+
+export const RATINGS =['G','PG','PG-13','R','NG-17'];
+
+export const DIALOG_CONFIG ={
+    VIDEO_PLAYER:{
+        width:'100vw',
+        height:'100vh',
+        maxWidth:'100vw',
+        maxHeight:'100vh',
+        panelClass:'video-player-dialog',
+        hasBackDrop:true,
+        disableClose:false
+    },
+    CHANGE_PASSWORD:{
+        width:'600px',
+        maxWidth:'90vw',
+        panelClass:'user-dialog',
+        hasBackDrop:true,
+        disableClose:false
+    },
+    CONFIRM:{
+        width:'500px',
+        panelClass:'custom-dialog-container',
+        hasBackDrop:true,
+        disableClose:false
+    },
+    MANAGE_USER:{
+          width:'600px',
+          maxWidth:'90vw',
+        panelClass:'user-dialog',
+        hasBackDrop:true,
+        disableClose:false
+    },
+    VIDEO_FROM:{
+           width:'95vw',
+        height:'1400vh',
+        maxWidth:'auto',
+        maxHeight:'95vh',
+        panelClass:'video-form-dialog',
+        hasBackDrop:true,
+        disableClose:false
+    }
+}

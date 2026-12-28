@@ -1,0 +1,12 @@
+{
+  "routes": [
+    "/",
+    "/signup",
+    "/login",
+    "/forgot-password",
+    "/reset-Password",
+    "/verify-email",
+    "/change-password",
+    "/home"
+  ]
+}
