@@ -1,0 +1,6 @@
+-Developed a Netflix-like application using Spring Boot, Microservices, and Angular.
+- Created REST APIs for content management and user authentication.
+- Implemented JWT and role-based authorization.
+- Added video browsing, search, and streaming features.
+- Used MySQL for storing application data.
+-  Live demo : https://ncs-ku.onrender.com
